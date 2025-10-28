@@ -62,7 +62,7 @@ npm install
 
 # Run the development server
 npm run dev
-```
+
 .
 ├── components/         # Reusable UI components
 ├── middleware/         # Middleware functions
@@ -78,6 +78,7 @@ npm run dev
 ├── next.config.js      # Next.js configuration
 ├── tailwind.config.js  # Tailwind CSS configuration
 └── package.json
+```
 
 🧑‍💻 Usage
 👔 Employers
